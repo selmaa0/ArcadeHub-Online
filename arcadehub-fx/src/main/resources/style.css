@@ -1,0 +1,389 @@
+/* ========== Global ========== */
+.root {
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-background-color: #1a1a2e;
+}
+
+/* ========== Connect Screen ========== */
+.connect-screen {
+    -fx-background-color: linear-gradient(to bottom right, #16213e, #0f3460);
+    -fx-padding: 60;
+    -fx-alignment: center;
+    -fx-spacing: 18;
+}
+
+.connect-title {
+    -fx-font-size: 36;
+    -fx-font-weight: bold;
+    -fx-text-fill: #e94560;
+}
+
+.connect-subtitle {
+    -fx-font-size: 14;
+    -fx-text-fill: #a0a0c0;
+}
+
+.connect-field {
+    -fx-max-width: 300;
+    -fx-pref-height: 38;
+    -fx-background-color: #16213e;
+    -fx-text-fill: #eee;
+    -fx-prompt-text-fill: #667;
+    -fx-border-color: #0f3460;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 8 12;
+    -fx-font-size: 14;
+}
+
+.connect-field:focused {
+    -fx-border-color: #e94560;
+}
+
+.btn-primary {
+    -fx-background-color: #e94560;
+    -fx-text-fill: white;
+    -fx-font-size: 15;
+    -fx-font-weight: bold;
+    -fx-padding: 10 40;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.btn-primary:hover {
+    -fx-background-color: #ff6b81;
+}
+
+.btn-primary:disabled {
+    -fx-background-color: #555;
+    -fx-text-fill: #999;
+}
+
+.error-label {
+    -fx-text-fill: #ff6b81;
+    -fx-font-size: 13;
+}
+
+/* ========== Lobby Screen ========== */
+.lobby-root {
+    -fx-background-color: #1a1a2e;
+}
+
+.lobby-topbar {
+    -fx-background-color: #16213e;
+    -fx-padding: 12 20;
+    -fx-spacing: 15;
+    -fx-alignment: center-left;
+}
+
+.lobby-title {
+    -fx-font-size: 22;
+    -fx-font-weight: bold;
+    -fx-text-fill: #e94560;
+}
+
+.lobby-info-box {
+    -fx-background-color: #16213e;
+    -fx-background-radius: 10;
+    -fx-padding: 16;
+    -fx-spacing: 6;
+}
+
+.lobby-code {
+    -fx-font-size: 18;
+    -fx-font-weight: bold;
+    -fx-text-fill: #53d8fb;
+}
+
+.info-text {
+    -fx-text-fill: #c0c0d8;
+    -fx-font-size: 13;
+}
+
+.status-badge {
+    -fx-text-fill: #ffd700;
+    -fx-font-weight: bold;
+    -fx-font-size: 13;
+}
+
+/* ========== Game Cards ========== */
+.game-card {
+    -fx-background-color: #16213e;
+    -fx-background-radius: 12;
+    -fx-padding: 20;
+    -fx-spacing: 8;
+    -fx-alignment: center;
+    -fx-pref-width: 180;
+    -fx-pref-height: 120;
+    -fx-cursor: hand;
+    -fx-border-color: transparent;
+    -fx-border-radius: 12;
+    -fx-border-width: 3;
+}
+
+.game-card:hover {
+    -fx-background-color: #1f2b47;
+    -fx-border-color: #53d8fb;
+}
+
+.game-card-selected {
+    -fx-background-color: #1f2b47;
+    -fx-border-color: #e94560;
+    -fx-border-width: 3;
+    -fx-border-radius: 12;
+}
+
+.game-card-icon {
+    -fx-font-size: 36;
+    -fx-text-fill: white;
+}
+
+.game-card-name {
+    -fx-font-size: 15;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.game-card-id {
+    -fx-font-size: 11;
+    -fx-text-fill: #888;
+}
+
+/* ========== Section Titles ========== */
+.section-title {
+    -fx-font-size: 14;
+    -fx-font-weight: bold;
+    -fx-text-fill: #a0a0c0;
+    -fx-padding: 8 0 4 0;
+}
+
+/* ========== Buttons ========== */
+.btn-secondary {
+    -fx-background-color: #0f3460;
+    -fx-text-fill: #eee;
+    -fx-font-size: 13;
+    -fx-padding: 8 18;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+
+.btn-secondary:hover {
+    -fx-background-color: #1a4a80;
+}
+
+.btn-accent {
+    -fx-background-color: #53d8fb;
+    -fx-text-fill: #111;
+    -fx-font-size: 13;
+    -fx-font-weight: bold;
+    -fx-padding: 8 18;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+
+.btn-accent:hover {
+    -fx-background-color: #7ee8ff;
+}
+
+.btn-start {
+    -fx-background-color: #00b894;
+    -fx-text-fill: white;
+    -fx-font-size: 16;
+    -fx-font-weight: bold;
+    -fx-padding: 12 36;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.btn-start:hover {
+    -fx-background-color: #00d4aa;
+}
+
+.btn-start:disabled {
+    -fx-background-color: #2d3436;
+    -fx-text-fill: #636e72;
+}
+
+/* ========== Text Fields (dark) ========== */
+.dark-field {
+    -fx-background-color: #0f3460;
+    -fx-text-fill: #eee;
+    -fx-prompt-text-fill: #667;
+    -fx-border-color: #1a4a80;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 8 12;
+    -fx-font-size: 13;
+}
+
+.dark-field:focused {
+    -fx-border-color: #53d8fb;
+}
+
+/* ========== Chat Panel ========== */
+.chat-box {
+    -fx-background-color: #16213e;
+    -fx-padding: 10;
+    -fx-spacing: 8;
+    -fx-pref-width: 260;
+}
+
+.chat-title {
+    -fx-font-size: 15;
+    -fx-font-weight: bold;
+    -fx-text-fill: #e94560;
+}
+
+.chat-area {
+    -fx-control-inner-background: #0d1b30;
+    -fx-text-fill: #ccc;
+    -fx-font-size: 12;
+    -fx-border-color: #1a3a5c;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+}
+
+.chat-input {
+    -fx-background-color: #0d1b30;
+    -fx-text-fill: #eee;
+    -fx-prompt-text-fill: #556;
+    -fx-border-color: #1a3a5c;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+    -fx-padding: 6 10;
+    -fx-font-size: 12;
+}
+
+.chat-send-btn {
+    -fx-background-color: #e94560;
+    -fx-text-fill: white;
+    -fx-font-size: 12;
+    -fx-padding: 6 14;
+    -fx-background-radius: 4;
+    -fx-cursor: hand;
+}
+
+/* ========== Game Screen ========== */
+.game-topbar {
+    -fx-background-color: #16213e;
+    -fx-padding: 10 20;
+    -fx-spacing: 15;
+    -fx-alignment: center-left;
+}
+
+.turn-your {
+    -fx-font-size: 16;
+    -fx-font-weight: bold;
+    -fx-text-fill: #00b894;
+}
+
+.turn-opponent {
+    -fx-font-size: 14;
+    -fx-text-fill: #888;
+}
+
+.board-container {
+    -fx-alignment: center;
+    -fx-padding: 20;
+}
+
+/* TicTacToe cells */
+.ttt-cell {
+    -fx-min-width: 90;
+    -fx-min-height: 90;
+    -fx-max-width: 90;
+    -fx-max-height: 90;
+    -fx-font-size: 32;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+}
+
+.ttt-cell-empty {
+    -fx-background-color: #16213e;
+    -fx-border-color: #2a3a5e;
+}
+
+.ttt-cell-empty:hover {
+    -fx-background-color: #1f2b47;
+    -fx-border-color: #53d8fb;
+    -fx-cursor: hand;
+}
+
+.ttt-cell-x {
+    -fx-background-color: #16213e;
+    -fx-text-fill: #53d8fb;
+    -fx-border-color: #2a3a5e;
+}
+
+.ttt-cell-o {
+    -fx-background-color: #16213e;
+    -fx-text-fill: #e94560;
+    -fx-border-color: #2a3a5e;
+}
+
+/* Connect4 */
+.c4-drop-btn {
+    -fx-min-width: 56;
+    -fx-pref-height: 32;
+    -fx-background-color: #0f3460;
+    -fx-text-fill: #53d8fb;
+    -fx-font-size: 16;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+
+.c4-drop-btn:hover {
+    -fx-background-color: #1a4a80;
+}
+
+.c4-drop-btn:disabled {
+    -fx-background-color: #1a1a2e;
+    -fx-text-fill: #333;
+}
+
+.match-end-overlay {
+    -fx-background-color: rgba(26, 26, 46, 0.95);
+    -fx-background-radius: 12;
+    -fx-border-color: #e94560;
+    -fx-border-radius: 12;
+    -fx-border-width: 2;
+    -fx-padding: 30;
+    -fx-alignment: center;
+    -fx-spacing: 10;
+    -fx-max-width: 350;
+    -fx-max-height: 200;
+}
+
+.match-end-text {
+    -fx-font-size: 22;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffd700;
+}
+
+.event-log {
+    -fx-control-inner-background: #0d1b30;
+    -fx-text-fill: #aaa;
+    -fx-font-size: 11;
+    -fx-border-color: #1a3a5c;
+    -fx-pref-height: 100;
+}
+
+/* ========== Leaderboard ========== */
+.leaderboard-root {
+    -fx-background-color: #1a1a2e;
+    -fx-padding: 20;
+    -fx-spacing: 15;
+}
+
+.leaderboard-title {
+    -fx-font-size: 22;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffd700;
+}
+
+.scroll-pane {
+    -fx-background: #1a1a2e;
+    -fx-background-color: #1a1a2e;
+}
